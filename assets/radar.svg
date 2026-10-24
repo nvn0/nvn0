@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="pele pele-radar" viewBox="0 0 645 438" width="645" height="438" style="max-width:100%;height:auto;--_bg:var(--pele-bg,#fff);--_fg:var(--pele-fg,#1f1f1f);--_m:var(--pele-muted,#6e6e6e);--_l:var(--pele-line,#1f1f1f);--_s:var(--pele-surface,#f3f3f3);--_a:var(--pele-surface-alt,#e6e6e6);--_b:var(--pele-border,#8a8a8a);--_c:var(--pele-accent,#5b7bd5);color:var(--_fg);--_tw:var(--pele-title-weight,bold);--_fm:var(--pele-font-mono,ui-monospace, SFMono-Regular, &quot;Cascadia Code&quot;, &quot;IBM Plex Mono&quot;, &quot;Roboto Mono&quot;, &quot;DejaVu Sans Mono&quot;, &quot;Liberation Mono&quot;, Menlo, Monaco, &quot;Consolas&quot;, &quot;Source Code Pro&quot;, monospace);font:16px sans-serif;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;font-family:var(--pele-font,-apple-system, BlinkMacSystemFont, &quot;Inter Variable&quot;, Inter, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif)" fill="var(--_fg)" role="graphics-document document" aria-roledescription="radar">
+  <text class="pele-title" font-weight="var(--_tw)" text-anchor="middle" xml:space="preserve"><tspan x="322.5" y="25.6"></tspan></text>
+  <g transform="translate(266.05,235)">
+    <g class="pele-graticule" fill="none" stroke="var(--_a)">
+      <circle r="26.67"/>
+      <circle r="53.33"/>
+      <circle r="80"/>
+      <circle r="106.67"/>
+      <circle r="133.33"/>
+      <circle r="160"/>
+    </g>
+    <path class="pele-axes" d="M0,0L0,-160M0,0L138.56,-80M0,0L138.56,80M0,0L0,160M0,0L-138.56,80M0,0L-138.56,-80" fill="none" stroke="var(--_b)"/>
+    <g class="pele-curves" fill-opacity="0.2" stroke-width="1.5" stroke-linejoin="round">
+      <path class="pele-curve" data-id="skills" fill="var(--pele-series-1,#4c78a8)" stroke="var(--pele-series-1,#4c78a8)" d="M0,-106.67 C32.98,-106.21 72.7,-85.49 94.69,-54.67 C116.67,-23.84 145.42,44.52 129.33,74.67 C113.23,104.81 37.69,126.29 0,122.67 C-37.69,119.04 -75.49,83.93 -92.38,53.33 C-109.26,22.73 -115.01,-30.13 -99.3,-57.33 C-83.6,-84.53 -32.98,-107.12 0,-106.67 Z"/>
+    </g>
+    <g class="pele-axis-labels" font-size="14">
+      <g class="pele-axis-label" data-id="net">
+        <text x="0" y="-179.6" text-anchor="middle">Network</text>
+      </g>
+      <g class="pele-axis-label" data-id="linux">
+        <text x="168.44" y="-92.6" text-anchor="middle">Linux</text>
+      </g>
+      <g class="pele-axis-label" data-id="sec">
+        <text x="195.17" y="102.4" text-anchor="middle">Cibersecurity</text>
+      </g>
+      <g class="pele-axis-label" data-id="script">
+        <text x="0" y="189.4" text-anchor="middle">Scripting</text>
+      </g>
+      <g class="pele-axis-label" data-id="virt">
+        <text x="-193.82" y="102.4" text-anchor="middle">Virtualization</text>
+      </g>
+      <g class="pele-axis-label" data-id="trouble">
+        <text x="-204.37" y="-92.6" text-anchor="middle">Troubleshooting</text>
+      </g>
+    </g>
+    <g class="pele-legend" font-size="14">
+      <g class="pele-legend-item" data-id="skills">
+        <rect x="263.66" y="-6" width="12" height="12" rx="2" fill="var(--pele-series-1,#4c78a8)" fill-opacity="0.4" stroke="var(--pele-series-1,#4c78a8)"/>
+      </g>
+    </g>
+  </g>
+</svg>
