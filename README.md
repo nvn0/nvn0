@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 ![Top Languages](./assets/top-langs.svg)
   
----  
+---
   
 ##  Preferred Languages:
   
@@ -41,7 +41,8 @@ Here are some ideas to get you started:
   <img align="left" alt="Nuno-PowerShell" width="50" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/powershell/powershell-original.svg">
   <img align="left" alt="Nuno-C" width="50" src="https://raw.githubusercontent.com/devicons/devicon/e1e71358efd844876dfc3217aa6429957ad92bc8/icons/c/c-original.svg">
   <img align="left" alt="Nuno-Csharp" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="leftr" alt="Nuno-Nim"  width="50" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/nim/nim-original.svg">
+  <img align="left" alt="Nuno-Nim"  width="50" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/nim/nim-original.svg">
+  <img align="leftr" alt="Nuno-D"  width="50" src="https://raw.githubusercontent.com/xandemon/developer-icons/refs/heads/main/icons/dlang.svg">
   
   
   
